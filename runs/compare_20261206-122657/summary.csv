@@ -1,0 +1,4 @@
+run,source,walked_s,speed,ref_speed,stride_s,ref_stride_s,track_deg
+20261206-122237_default,default (textbook normal gait),20.0,1.25,1.3,0.91,1.08,8.1
+20261206-115823_video_1,videos 1.mp4,20.0,0.87,0.83,1.27,1.28,4.3
+20261206-121327_video_2,videos 2.mp4,20.0,1.32,1.28,1.11,1.08,6.6

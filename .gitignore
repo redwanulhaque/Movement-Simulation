@@ -1,12 +1,3 @@
 __pycache__/
 *.pyc
-
-# downloaded automatically by video_to_gait.py
-models/
-
-# training results, personal videos and documents stay local
-runs/
-videos/
-*.docx
-*.pptx
 ~$*
